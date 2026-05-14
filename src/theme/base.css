@@ -55,19 +55,28 @@
 }
 
 /*
- * Square corners for all shadcn/ui primitives to match the design system.
- * This overrides the default rounded classes in shadcn components without
- * modifying their source files and maintain Shadcn components code intact from cli generated.
-   Placed outside @layer so it takes precedence
- * over Tailwind utility classes. Customers who want rounded corners can
- * remove this block or override per-component via className.
+ * Wards brand radius overrides — pill buttons, slight radius on inputs/cards,
+ * neutral squared menus. Per-component radii take precedence over the
+ * shadcn defaults via [data-slot] selectors.
  */
-[data-slot="accordion-trigger"],
+[data-slot="button"] {
+    border-radius: 16px;
+}
+[data-slot="input"],
+[data-slot="textarea"],
+[data-slot="native-select"],
+[data-slot="input-otp-slot"] {
+    border-radius: 3px;
+}
+[data-slot="card"],
 [data-slot="alert"],
 [data-slot="alert-dialog-content"],
-[data-slot="button"],
-[data-slot="card"],
 [data-slot="dialog-content"],
+[data-slot="popover-content"],
+[data-slot="tooltip-content"] {
+    border-radius: 4px;
+}
+[data-slot="accordion-trigger"],
 [data-slot="dialog-close"],
 [data-slot="dropdown-menu-content"],
 [data-slot="dropdown-menu-item"],
@@ -75,18 +84,11 @@
 [data-slot="dropdown-menu-radio-item"],
 [data-slot="dropdown-menu-sub-trigger"],
 [data-slot="dropdown-menu-sub-content"],
-[data-slot="input"],
-[data-slot="input-otp-slot"],
-[data-slot="native-select"],
 [data-slot="navigation-menu-trigger"],
 [data-slot="navigation-menu-content"],
 [data-slot="navigation-menu-viewport"],
 [data-slot="navigation-menu-link"],
-[data-slot="popover-content"],
 [data-slot="popover-trigger"],
-[data-slot="sheet-close"],
-[data-slot="skeleton"],
-[data-slot="textarea"],
-[data-slot="tooltip-content"] {
+[data-slot="sheet-close"] {
     border-radius: 0;
 }

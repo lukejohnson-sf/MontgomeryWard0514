@@ -53,7 +53,7 @@ export function ProductImage({ src, alt, className, imageProps, ...dynamicImageP
         return (
             <div
                 className={cn(
-                    'rounded-none flex items-center justify-center w-full h-full aspect-square bg-secondary/20',
+                    'rounded-none flex items-center justify-center w-full h-full aspect-square bg-white',
                     className
                 )}>
                 <div className="text-center text-muted-foreground">

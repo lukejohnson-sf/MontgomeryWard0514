@@ -70,7 +70,7 @@ const ProductImageContainer = ({
 
     return (
         <div
-            className={`${showNavigationArrows ? 'group/image ' : ''}relative overflow-hidden bg-secondary/20 flex flex-col ${
+            className={`${showNavigationArrows ? 'group/image ' : ''}relative overflow-hidden bg-white flex flex-col ${
                 imgAspectRatio === 1 ? 'aspect-square' : ''
             } ${className || ''}`}
             style={heightStyle}>

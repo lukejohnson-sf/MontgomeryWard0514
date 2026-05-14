@@ -1,7 +1,17 @@
 :root {
     /* brand primary (e.g. Write a Review button) */
-    --brand-primary: #000000;
-    --brand-primary-hover: #333333;
+    --brand-primary: #D71921;
+    --brand-primary-hover: #b51017;
+
+    /* Wards / Montgomery Ward brand palette */
+    --brand-red: #D71921;
+    --brand-red-hover: #b51017;
+    --brand-teal: #0081A0;
+    --brand-teal-hover: #006a85;
+    --brand-yellow: #FFF600;
+    --brand-yellow-hover: #e6dd00;
+    --brand-link: #BD081C;
+    --brand-text: #393939;
 
     /* Market Street Brand Colors */
     --brand-black: #000000;

@@ -129,6 +129,13 @@ export const links: LinksFunction = () => {
     return [
         // Preload critical fonts
         { rel: 'preload', href: sen, as: 'font', type: 'font/woff2', crossOrigin: 'anonymous' },
+        // Wards brand font — Nunito Sans
+        { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
+        { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossOrigin: 'anonymous' },
+        {
+            rel: 'stylesheet',
+            href: 'https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,wght@0,300..900;1,300..900&display=swap',
+        },
         { rel: 'preload', href: appStylesHref, as: 'style' },
         { rel: 'stylesheet', href: appStylesHref },
     ];

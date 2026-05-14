@@ -1,8 +1,8 @@
 @theme inline {
     /* Font families */
-    --font-sans: 'Sen', -apple-system, 'system-ui', 'Helvetica Neue', Arial, sans-serif;
-    --font-serif: 'Sen', Georgia, serif;
-    --font-mono: 'Sen', 'Courier New', monospace;
+    --font-sans: 'Nunito Sans', -apple-system, 'system-ui', 'Helvetica Neue', Arial, sans-serif;
+    --font-serif: 'Nunito Sans', Georgia, serif;
+    --font-mono: 'Nunito Sans', 'Courier New', monospace;
 
     /* DEPRECATED: Custom font size overrides (non-standard Tailwind values)
      * TODO: Migrate components to use standard Tailwind sizes (text-sm, text-2xl) in a future PR

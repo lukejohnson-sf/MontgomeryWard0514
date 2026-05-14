@@ -43,6 +43,19 @@ function LocationKeyedSearch() {
     return <Search key={`${location.pathname}${location.search}`} />;
 }
 
+function PencilBanner() {
+    return (
+        <div className="h-10 flex items-center justify-center bg-[#0081A0] text-white text-sm font-medium px-4">
+            <span>
+                Buy Now, Pay Later with Wards Credit.{' '}
+                <Link to="/" className="underline underline-offset-2 hover:opacity-90">
+                    Learn More
+                </Link>
+            </span>
+        </div>
+    );
+}
+
 export default function Header({ children, beforeHeader, variant = 'full' }: HeaderProps): ReactElement {
     const { t } = useTranslation('header');
     const headerRef = useRef<HTMLElement>(null);
@@ -74,13 +87,14 @@ export default function Header({ children, beforeHeader, variant = 'full' }: Hea
             <header
                 ref={headerRef}
                 className="bg-header-background text-header-foreground border-b border-border sticky top-0 z-50">
+                <PencilBanner />
                 <div className="section-container">
                     <div className="flex items-center h-16">
                         <Link to="/" className="flex-shrink-0 flex items-center" data-testid="header-logo">
                             <img
                                 src={logo}
                                 alt={t('logoAlt')}
-                                className="h-3 lg:h-4 w-auto [filter:var(--header-logo-filter)]"
+                                className="h-6 lg:h-8 w-auto [filter:var(--header-logo-filter)]"
                             />
                         </Link>
                         <div className="flex-1" />
@@ -95,6 +109,7 @@ export default function Header({ children, beforeHeader, variant = 'full' }: Hea
         <header
             ref={headerRef}
             className="bg-header-background text-header-foreground border-b border-border sticky top-0 z-50">
+            <PencilBanner />
             <div className="flex justify-end section-container">{beforeHeader}</div>
             <div className="section-container py-6">
                 {/* Top row: Logo left, Icons right */}
@@ -104,7 +119,7 @@ export default function Header({ children, beforeHeader, variant = 'full' }: Hea
                         <img
                             src={logo}
                             alt={t('logoAlt')}
-                            className="h-3 lg:h-4 w-auto [filter:var(--header-logo-filter)]"
+                            className="h-7 lg:h-9 w-auto [filter:var(--header-logo-filter)]"
                         />
                     </Link>
 

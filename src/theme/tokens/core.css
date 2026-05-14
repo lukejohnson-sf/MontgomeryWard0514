@@ -1,31 +1,31 @@
 :root {
     /* core */
     --background: #ffffff;
-    --foreground: #000000;
+    --foreground: #393939;
 
     --card: #ffffff;
-    --card-foreground: #000000;
+    --card-foreground: #393939;
 
-    --popover: #000000;
-    --popover-foreground: #ffffff;
+    --popover: #ffffff;
+    --popover-foreground: #393939;
 
-    --primary: #000000;
+    --primary: #D71921;
     --primary-foreground: #ffffff;
 
-    --secondary: #F8F8F8;
+    --secondary: #FFF600;
     --secondary-foreground: #000000;
 
     --muted: #f5f5f5;
     --muted-foreground: #6B6B6B;
     --muted-hover: #ebebeb;
 
-    --accent: #fafafa;
-    --accent-foreground: #000000;
+    --accent: #D71921;
+    --accent-foreground: #ffffff;
 
-    --border: rgba(0, 0, 0, 0.08);
+    --border: #C0C0C0;
     --border-subtle: #D1D5DB;
-    --input: #e8e8e8;
-    --ring: #000000;
+    --input: #C0C0C0;
+    --ring: #D71921;
 
     /* separator colors */
     --separator: rgba(0, 0, 0, 0.08);
