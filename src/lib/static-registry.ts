@@ -24,7 +24,7 @@ import { registry } from '@/lib/registry';
  * 
  * DO NOT EDIT THIS FUNCTION MANUALLY - it will be overwritten on next build.
  * 
- * Components registered: Content.contentCard, Content.hero, Content.pdImage, Content.popularCategory, Content.productRecommendations, Content.productTile, Layout.grid, Layout.heroCarousel, Layout.popularCategories, Layout.productCarousel
+ * Components registered: Content.contentCard, Content.hero, Content.pdImage, Content.popularCategory, Content.productRecommendations, Content.productTile, Content.promoBanner, Layout.grid, Layout.heroCarousel, Layout.popularCategories, Layout.productCarousel
  */
 export function initializeRegistry(targetRegistry = registry): void {
     targetRegistry.registerImporter('Content.contentCard', () => import('../components/content-card/index'));
@@ -33,6 +33,7 @@ export function initializeRegistry(targetRegistry = registry): void {
     targetRegistry.registerImporter('Content.popularCategory', () => import('../components/home/popular-category/index'), { loader: 'loader' });
     targetRegistry.registerImporter('Content.productRecommendations', () => import('../components/product-recommendations/index'));
     targetRegistry.registerImporter('Content.productTile', () => import('../components/product-tile/index'), { loader: 'loader' });
+    targetRegistry.registerImporter('Content.promoBanner', () => import('../components/promo-banner/index'));
     targetRegistry.registerImporter('Layout.grid', () => import('../components/grid/index'));
     targetRegistry.registerImporter('Layout.heroCarousel', () => import('../components/hero-carousel/index'), { fallback: 'fallback' });
     targetRegistry.registerImporter('Layout.popularCategories', () => import('../components/home/popular-categories/index'), { loader: 'loader' });
